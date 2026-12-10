@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recuperacion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav aria-label="Navegación principal">
+        <a href="index.html" aria-current="page">Condicionales</a>
+        <a href="variable_objeto.html">Variable objeto</a>
+        <a href="arreglos.html">Arreglos</a>
+    </nav>
+    <h1>Ejercicios Condicionales</h1>
+    <h2>Calculo de piezas con descuento</h2>
+    <label>No. Piezas:</label>
+    <input type="number" id="piezas"><br><br>
+    <label>Precio por pieza:</label>
+    <input type="number" id="precio"><br><br>
+    <button onclick="calcular()">Calcular</button>
+    <p id="resultado"></p>
+
+    <hr>
+
+    <h2>Calculo de Sueldo por Categoria</h2>
+    <label>Sueldo:</label>
+    <input type="number" id="sueldo"><br><br>
+
+    <label>Categoria:</label>
+    <select id="categoria">
+        <option value="1">1- Soporte (20%)</option>
+        <option value="2">2- Project Manager (40%)</option>
+        <option value="3">3- Programador Jr (25%)</option>
+        <option value="4">4- Programador Sr (35%)</option>
+    </select><br><br>
+
+    <button onclick="calcularSueldo()">Calcular</button>
+    <p id="resultadoSueldo"></p>
+
+    <hr>
+
+    <h2>Calculadora de Tabla de Multiplicar</h2>
+    <label>Tabla 1:</label>
+    <input type="number" id="numTabla1"><br><br>
+
+    <label>Tabla 2:</label>
+    <input type="number" id="numTabla2"><br><br>
+
+<button onclick="calcularTabla()">Generar Tablas</button>
+<div id="resultadoTabla"></div>
+
+    <hr>
+
+    <h2>Numero Secreto</h2>
+    <label>Ingresa un numero del 1 al 10:</label>
+    <input type="number" id="numUsuario"><br><br>
+
+    <button onclick="adivinarNumero()">Adivinar</button>
+    <p id="resultadoSecreto"></p>
+
+    <hr>
+
+    <h2>Calculadora básica</h2>
+    <label for="operando1">Primer número:</label>
+    <input type="number" id="operando1" step="any"><br><br>
+
+    <label for="operacion">Operación:</label>
+    <select id="operacion">
+        <option value="" selected disabled>Selecciona una operación</option>
+        <option value="sumar">Suma (+)</option>
+        <option value="restar">Resta (-)</option>
+        <option value="multiplicar">Multiplicación (×)</option>
+        <option value="dividir">División (÷)</option>
+    </select><br><br>
+
+    <label for="operando2">Segundo número:</label>
+    <input type="number" id="operando2" step="any"><br><br>
+
+    <button onclick="calcularOperacion()">Calcular</button>
+    <p id="resultadoCalculadora" aria-live="polite"></p>
+
+    <script src="script.js"></script>
+</body>
+</html>

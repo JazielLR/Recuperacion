@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css" />
+    <title>Variable Objeto</title>
+</head>
+<body>
+    <nav aria-label="Navegación principal">
+        <a href="index.html">Condicionales</a>
+        <a href="variable_objeto.html" aria-current="page">Variable objeto</a>
+        <a href="arreglos.html">Arreglos</a>
+    </nav>
+
+    <h1>Ejercicios Variable Objeto</h1>
+    <h3>Conversor de Peso</h3>
+    <input type="number" id="cantidad" placeholder="Cantidad">
+    <select id="origen">
+        <option value="kg">kg</option>
+        <option value="g">g</option>
+        <option value="mg">mg</option>
+    </select>
+    <select id="destino">
+        <option value="kg">kg</option>
+        <option value="g">g</option>
+        <option value="mg">mg</option>
+    </select>
+    <button onclick="realizarConversion()">Convertir</button>
+    <p id="resultado"></p>
+
+    <hr>
+
+    <h3>Calculadora de IMC</h3>
+    <input type="number" id="peso" placeholder="Peso en kg" step="any">
+    <input type="number" id="altura" placeholder="Altura en m" step="any">
+    <button onclick="realizarIMC()">Calcular IMC</button>
+    <p id="resultadoIMC"></p>
+
+    <hr>
+
+    <h3>Área de un círculo</h3>
+    <label for="radioCirculo">Radio en cm:</label>
+    <input type="number" id="radioCirculo" min="0" step="any" placeholder="Radio">
+    <button onclick="calcularAreaCirculo()">Calcular área</button>
+    <p id="resultadoCirculo" aria-live="polite"></p>
+
+    <script src="variable_objeto.js"></script>
+</body>
+</html>

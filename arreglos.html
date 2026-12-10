@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Ejercicios de arreglos</title>
+</head>
+<body class="arreglos">
+    <nav aria-label="Navegación principal">
+        <a href="index.html">Condicionales</a>
+        <a href="variable_objeto.html">Variable objeto</a>
+        <a href="arreglos.html" aria-current="page">Arreglos</a>
+    </nav>
+
+    <h1>Ejercicios con arreglos</h1>
+
+    <h2>Muertes por día</h2>
+    <label for="cantidadMuertes">Muertes registradas hoy:</label>
+    <input type="number" id="cantidadMuertes" min="0" step="1">
+    <button onclick="registrarMuertes()">Registrar día</button>
+    <p id="resultadoMuertes" aria-live="polite"></p>
+
+    <h2>Nombres</h2>
+    <label for="nuevoNombre">Escribe un nombre:</label>
+    <input type="text" id="nuevoNombre">
+    <button onclick="agregarNombre()">Agregar nombre</button>
+    <p id="resultadoNombres" aria-live="polite"></p>
+
+    <h2>Letras de una palabra</h2>
+    <label for="palabra">Escribe una palabra:</label>
+    <input type="text" id="palabra">
+    <button onclick="separarLetras()">Separar letras</button>
+    <p id="resultadoLetras" aria-live="polite"></p>
+
+    <h2>Sueldos</h2>
+    <label for="sueldo">Escribe un sueldo:</label>
+    <input type="number" id="sueldo" min="0" step="any">
+    <button onclick="agregarSueldo()">Agregar sueldo</button>
+    <p id="resultadoSueldos" aria-live="polite"></p>
+
+    <h2>Agenda</h2>
+    <label for="fechaEvento">Fecha:</label>
+    <input type="date" id="fechaEvento">
+    <label for="evento">Actividad:</label>
+    <input type="text" id="evento">
+    <button onclick="agregarEvento()">Agregar a la agenda</button>
+    <p id="resultadoAgenda" aria-live="polite"></p>
+
+    <h2>Total de números</h2>
+    <label for="numeroUno">Primer número:</label>
+    <input type="number" id="numeroUno" step="any">
+    <label for="numeroDos">Segundo número:</label>
+    <input type="number" id="numeroDos" step="any">
+    <button onclick="calcularTotal()">Calcular total</button>
+    <p id="resultadoTotal" aria-live="polite"></p>
+
+    <script src="arreglos.js"></script>
+</body>
+</html>
